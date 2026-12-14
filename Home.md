@@ -14,6 +14,10 @@ Bot de sécurité défensive Discord. Projet en développement ; consulter les l
 - [Contrats versionnés](https://github.com/CorvusSoftware/cDefensor/wiki/Contrats)
 - [Périmètre et état des jalons](https://github.com/CorvusSoftware/cDefensor/wiki/Roadmap)
 - [Maintenance du wiki](https://github.com/CorvusSoftware/cDefensor/wiki/Maintenance)
+- [Contribuer au projet](https://github.com/CorvusSoftware/cDefensor/wiki/Contribution)
+- [Code de conduite](https://github.com/CorvusSoftware/cDefensor/wiki/Code-de-conduite)
+- [Signaler une vulnérabilité](https://github.com/CorvusSoftware/cDefensor/wiki/Signalement-de-securite)
+- [Assistance](https://github.com/CorvusSoftware/cDefensor/wiki/Assistance)
 - [Catalogue technique](https://github.com/CorvusSoftware/cDefensor/wiki/Catalogue)
 
 [Code source](https://github.com/CorvusSoftware/cDefensor)
