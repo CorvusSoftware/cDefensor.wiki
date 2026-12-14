@@ -35,6 +35,7 @@ Inventaire des fichiers présents. Une définition de commande ne signifie pas q
 - [014_member_role_observations.sql](https://github.com/CorvusSoftware/cDefensor/blob/main/database/migrations/014_member_role_observations.sql)
 - [015_role_permission_triage.sql](https://github.com/CorvusSoftware/cDefensor/blob/main/database/migrations/015_role_permission_triage.sql)
 - [016_member_role_triage.sql](https://github.com/CorvusSoftware/cDefensor/blob/main/database/migrations/016_member_role_triage.sql)
+- [017_deferred_member_observations.sql](https://github.com/CorvusSoftware/cDefensor/blob/main/database/migrations/017_deferred_member_observations.sql)
 
 ## Schémas JSON
 
